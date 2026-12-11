@@ -1,0 +1,29 @@
+{
+  "id": "marketing",
+  "name": "Marketing tips",
+  "icon": "📈",
+  "description": "Practical marketing ideas and key terms, with a focus on local businesses.",
+  "items": [
+    { "id": "one-cta", "title": "One page, one main action", "body": "Every page should have one clear call to action (Book now, WhatsApp us, Get a quote). Too many choices make people choose nothing." },
+    { "id": "benefit-headline", "title": "Benefits beat features", "body": "\"Open until midnight\" is a feature. \"Get your nails done after work\" is a benefit. Lead with what the customer gains." },
+    { "id": "google-profile", "title": "Complete the Google Business Profile", "body": "For local businesses, the Google Business Profile is often seen before the website. Fill in hours, services, photos and the correct category." },
+    { "id": "nap", "title": "NAP consistency", "body": "Keep the business Name, Address and Phone exactly the same everywhere: website, Google, Instagram, directories. Search engines trust consistent details." },
+    { "id": "local-keywords", "title": "Use local keywords", "body": "Write the way people search: the service plus the area. \"Nail salon in Al Reem Island\" is better than just \"nail salon\"." },
+    { "id": "reply-reviews", "title": "Reply to every review", "body": "Thank good reviews and answer bad ones calmly and helpfully. Future customers read the replies as much as the reviews." },
+    { "id": "social-proof", "title": "Social proof", "body": "People trust what other people do. Real reviews, client logos, photos of real work and numbers of happy customers all build trust." },
+    { "id": "aida", "title": "AIDA", "body": "A classic structure for ads and pages: Attention → Interest → Desire → Action. Grab attention, make it relevant, make them want it, tell them what to do." },
+    { "id": "ctr", "title": "CTR: click-through rate", "body": "CTR = clicks ÷ impressions. If an ad is shown 1,000 times and clicked 20 times, the CTR is 2%." },
+    { "id": "conversion-rate", "title": "Conversion rate", "body": "Conversion rate = conversions ÷ visitors. 500 visitors and 10 bookings means a 2% conversion rate." },
+    { "id": "cac", "title": "CAC: customer acquisition cost", "body": "CAC = marketing spend ÷ new customers. Spend AED 1,000 and win 20 customers: CAC is AED 50." },
+    { "id": "ltv", "title": "LTV: lifetime value", "body": "How much a customer spends with a business over the whole relationship. If LTV is much higher than CAC, the marketing is profitable." },
+    { "id": "ab-test", "title": "A/B test one thing at a time", "body": "Change only one element (headline, button text, image) between version A and B. Otherwise you won't know what caused the difference." },
+    { "id": "utm", "title": "UTM links", "body": "Add UTM parameters to links in ads, bios and emails so analytics shows exactly where each visitor came from.", "example": "yoursite.com/?utm_source=instagram\n  &utm_medium=bio&utm_campaign=eid" },
+    { "id": "retargeting", "title": "Retargeting", "body": "Showing ads to people who already visited the website or engaged with the page. They already know you, so they're warmer leads." },
+    { "id": "own-email", "title": "Own your audience", "body": "Followers belong to the platform; an email or WhatsApp list belongs to the business. Always give people a reason to join it." },
+    { "id": "consistency", "title": "Consistency beats volume", "body": "Posting regularly on a schedule you can keep usually works better than posting a lot for a week and then disappearing." },
+    { "id": "persona", "title": "Write for one person", "body": "Picture one ideal customer (age, job, problem) and write to them. Copy written for everyone speaks to no one." },
+    { "id": "before-after", "title": "Show the transformation", "body": "For salons, cleaners, gyms and renovators, before-and-after photos explain the value in one second. Always get the client's permission." },
+    { "id": "speed", "title": "Speed is marketing", "body": "Slow websites lose visitors before they see anything. Compress images, keep pages light, and test on a phone with mobile data." },
+    { "id": "whatsapp-cta", "title": "Make contact one tap", "body": "Many customers prefer messaging to calling. A visible WhatsApp button with a pre-filled message removes friction." }
+  ]
+}
