@@ -1,0 +1,17 @@
+{
+  "_comment": "Smart mode: if the name of the app in front contains one of these words, Kalima shows a card from that pack. Only the app's name is checked — never window titles or screen content. Add your favourite apps!",
+  "rules": [
+    {
+      "pack": "programming",
+      "apps": ["code", "cursor", "visual studio", "devenv", "xcode", "intellij", "idea64", "pycharm", "webstorm", "phpstorm", "android studio", "studio64", "sublime", "atom", "zed", "terminal", "iterm", "warp", "windowsterminal", "powershell", "cmd", "github desktop", "githubdesktop", "postman", "docker"]
+    },
+    {
+      "pack": "marketing",
+      "apps": ["canva", "hubspot", "mailchimp", "buffer", "hootsuite", "meta business", "later", "capcut", "adobe express", "semrush"]
+    },
+    {
+      "pack": "medical",
+      "apps": ["complete anatomy", "amboss", "osmosis", "lecturio", "uworld", "medscape", "epocrates", "visible body"]
+    }
+  ]
+}

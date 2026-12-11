@@ -1,0 +1,40 @@
+{
+  "name": "kalima",
+  "productName": "Kalima",
+  "version": "0.1.0",
+  "description": "Learn a little while you work: small cards with words, tips and terms that pop up on your computer.",
+  "main": "main.js",
+  "author": "Abdelrahman Safaaeldin",
+  "license": "MIT",
+  "homepage": "https://github.com/drasd-personal/kalima",
+  "repository": { "type": "git", "url": "https://github.com/drasd-personal/kalima.git" },
+  "scripts": {
+    "start": "electron .",
+    "test": "node test/core.test.js",
+    "dist:mac": "electron-builder --mac --publish never",
+    "dist:win": "electron-builder --win --publish never"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.drasd.kalima",
+    "productName": "Kalima",
+    "artifactName": "Kalima-${version}-${os}-${arch}.${ext}",
+    "files": ["main.js", "preload.js", "src/**", "renderer/**", "packs/**", "rules.json", "assets/**"],
+    "directories": { "output": "dist" },
+    "mac": {
+      "target": [{ "target": "dmg", "arch": ["universal"] }],
+      "icon": "assets/icon.png",
+      "category": "public.app-category.education",
+      "identity": "-",
+      "extendInfo": { "LSUIElement": true }
+    },
+    "win": {
+      "target": [{ "target": "nsis", "arch": ["x64", "arm64"] }],
+      "icon": "assets/icon.png"
+    },
+    "nsis": { "oneClick": true, "perMachine": false, "createDesktopShortcut": false }
+  }
+}
