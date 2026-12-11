@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'">
+  <title>Kalima settings</title>
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+  <header class="head">
+    <span class="logo" aria-hidden="true">ك</span>
+    <div>
+      <h1>Kalima</h1>
+      <p class="sub">Small things to learn, while you work.</p>
+    </div>
+    <span class="learned" id="learned"></span>
+  </header>
+
+  <section class="sec">
+    <h2>What do you want to learn?</h2>
+    <div class="packs" id="packs"></div>
+  </section>
+
+  <section class="sec" id="langSec">
+    <h2>🌍 Languages</h2>
+    <label class="row">
+      <span>I want to learn</span>
+      <select id="learn"></select>
+    </label>
+    <div class="row col">
+      <span>Show translations in</span>
+      <div class="chips" id="known"></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Smart mode</h2>
+    <label class="switch-row">
+      <input type="checkbox" id="smart">
+      <span class="switch" aria-hidden="true"></span>
+      <span>Match cards to what I'm working on</span>
+    </label>
+    <p class="note">When it's time for a card, Kalima checks <b>only the name of the app in front</b>. In VS Code you get a programming tip; in Canva, a marketing tip. It never reads your screen, window titles or what you type, and nothing leaves your computer. In other apps (like your browser), you get cards from the topics you ticked above.</p>
+  </section>
+
+  <section class="sec">
+    <h2>Timing</h2>
+    <label class="row">
+      <span>Show a card every</span>
+      <select id="every">
+        <option value="15">15 minutes</option>
+        <option value="30">30 minutes</option>
+        <option value="60">1 hour</option>
+        <option value="120">2 hours</option>
+        <option value="240">4 hours</option>
+      </select>
+    </label>
+    <label class="row">
+      <span>Keep each card on screen for</span>
+      <select id="secs">
+        <option value="10">10 seconds</option>
+        <option value="20">20 seconds</option>
+        <option value="30">30 seconds</option>
+        <option value="60">1 minute</option>
+      </select>
+    </label>
+    <label class="switch-row">
+      <input type="checkbox" id="login">
+      <span class="switch" aria-hidden="true"></span>
+      <span>Start Kalima when my computer starts</span>
+    </label>
+  </section>
+
+  <div class="bottom">
+    <span class="saved" id="saved" aria-live="polite"></span>
+    <button class="btn primary" id="now">Show me a card now</button>
+  </div>
+  <p class="foot">Kalima keeps running in the <span id="where">menu bar</span>. Close this window anytime. Settings save automatically.</p>
+
+  <script src="settings.js"></script>
+</body>
+</html>
