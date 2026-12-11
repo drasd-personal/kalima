@@ -1,0 +1,156 @@
+:root {
+  --bg: #f6f4ef;
+  --card: #ffffff;
+  --ink: #1d2433;
+  --muted: #667085;
+  --line: #e6e1d6;
+  --accent: #0f766e;
+  --accent-soft: #e0f2ef;
+  --gold: #c58a1d;
+  --radius: 16px;
+  --shadow: 0 1px 2px rgba(16, 24, 40, .05), 0 4px 16px rgba(16, 24, 40, .06);
+  font-family: "Segoe UI", system-ui, -apple-system, "Noto Sans", "Noto Sans Arabic", sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #12161f;
+    --card: #1b2130;
+    --ink: #eef1f6;
+    --muted: #9aa4b5;
+    --line: #2a3243;
+    --accent: #2dd4bf;
+    --accent-soft: #133b39;
+    --gold: #f0b54a;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0 auto;
+  max-width: 880px;
+  padding: 24px 18px 40px;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.45;
+}
+
+/* Header */
+.top { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: 12px; }
+.logo {
+  width: 48px; height: 48px; border-radius: 14px;
+  display: grid; place-items: center;
+  background: var(--accent); color: #fff;
+  font-size: 28px; font-weight: 700;
+}
+h1 { margin: 0; font-size: 26px; letter-spacing: -.02em; }
+.tagline { margin: 0; color: var(--muted); font-size: 14px; }
+.progress {
+  font-size: 13px; color: var(--muted);
+  background: var(--card); border: 1px solid var(--line);
+  padding: 6px 12px; border-radius: 999px;
+}
+.progress b { color: var(--accent); }
+
+/* Setup */
+.setup {
+  margin-top: 20px; padding: 16px;
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  display: grid; grid-template-columns: 220px 1fr; gap: 16px;
+}
+@media (max-width: 600px) { .setup { grid-template-columns: 1fr; } }
+.field { display: flex; flex-direction: column; gap: 6px; }
+.field-label { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+select, input[type="search"] {
+  font: inherit; color: var(--ink); background: var(--bg);
+  border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px;
+}
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip {
+  font: inherit; font-size: 14px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--bg); color: var(--ink);
+  padding: 7px 12px; border-radius: 999px;
+}
+.chip[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 600; }
+
+/* Tabs */
+.tabs { display: flex; gap: 6px; margin: 20px 0 14px; border-bottom: 1px solid var(--line); }
+.tab {
+  font: inherit; font-weight: 600; cursor: pointer;
+  background: none; border: none; color: var(--muted);
+  padding: 10px 14px; border-bottom: 3px solid transparent; margin-bottom: -1px;
+}
+.tab[aria-selected="true"] { color: var(--accent); border-bottom-color: var(--accent); }
+
+.hint { color: var(--muted); margin: 0 0 12px; font-size: 14px; }
+
+/* Cards */
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: var(--shadow); padding: 16px;
+  display: flex; flex-direction: column; gap: 10px;
+}
+.card.learned { border-color: var(--accent); }
+.card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+.word { font-size: 28px; font-weight: 700; letter-spacing: -.01em; }
+.word[dir="rtl"] { font-size: 32px; }
+.card .word { text-align: left; }
+.roman { color: var(--muted); font-size: 14px; font-style: italic; }
+.cat { font-size: 12px; color: var(--gold); font-weight: 600; }
+.icon-btn {
+  font: inherit; cursor: pointer; flex-shrink: 0;
+  width: 38px; height: 38px; border-radius: 50%;
+  border: 1px solid var(--line); background: var(--bg); color: var(--ink);
+  display: grid; place-items: center; font-size: 17px;
+}
+.icon-btn:hover { border-color: var(--accent); }
+
+.translations { list-style: none; margin: 0; padding: 0; border-top: 1px dashed var(--line); }
+.translations li {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 10px;
+  padding: 7px 0; border-bottom: 1px dashed var(--line);
+}
+.translations li:last-child { border-bottom: none; }
+.lang-tag { font-size: 12px; font-weight: 600; color: var(--muted); min-width: 64px; }
+.t-word { text-align: end; }
+.t-word small { display: block; color: var(--muted); font-style: italic; }
+
+.learn-btn {
+  font: inherit; font-size: 14px; cursor: pointer; align-self: flex-start;
+  border: 1px solid var(--line); background: none; color: var(--muted);
+  padding: 6px 12px; border-radius: 999px;
+}
+.card.learned .learn-btn { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
+
+/* Browse */
+.filters { display: flex; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+.filters input { flex: 1; min-width: 200px; }
+.empty { color: var(--muted); text-align: center; padding: 40px 0; }
+
+/* Practice */
+.flash {
+  max-width: 460px; margin: 0 auto; text-align: center;
+  background: var(--card); border: 1px solid var(--line); border-radius: 22px;
+  box-shadow: var(--shadow); padding: 34px 22px;
+}
+.flash .word { font-size: 44px; }
+.flash { position: relative; }
+.flash .card-head { justify-content: center; }
+.flash .card-head .icon-btn { position: absolute; top: 18px; right: 18px; }
+.flash .translations { text-align: start; margin-top: 18px; }
+.flash-count { color: var(--muted); font-size: 13px; margin-bottom: 14px; }
+.flash-actions { display: flex; justify-content: center; gap: 10px; margin-top: 22px; flex-wrap: wrap; }
+.btn {
+  font: inherit; font-weight: 600; cursor: pointer;
+  padding: 10px 18px; border-radius: 12px; border: 1px solid var(--line);
+  background: var(--bg); color: var(--ink);
+}
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+.foot { margin-top: 34px; text-align: center; color: var(--muted); font-size: 13px; }
+.foot a { color: var(--accent); }
+
+button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalima — learn one language through all the ones you know</title>
+  <meta name="description" content="Free, open-source word learning app for multilingual people. Pick a language to learn and see every word in all the languages you already speak.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">ك</span>
+      <div>
+        <h1>Kalima</h1>
+        <p class="tagline">Learn one language through all the ones you know</p>
+      </div>
+    </div>
+    <div class="progress" id="progress" aria-live="polite"></div>
+  </header>
+
+  <section class="setup" aria-label="Your languages">
+    <label class="field">
+      <span class="field-label">I want to learn</span>
+      <select id="learnSelect"></select>
+    </label>
+    <div class="field">
+      <span class="field-label">Show translations in</span>
+      <div class="chips" id="knownChips" role="group" aria-label="Languages you know"></div>
+    </div>
+  </section>
+
+  <nav class="tabs" role="tablist">
+    <button role="tab" class="tab" data-view="today" aria-selected="true">Today</button>
+    <button role="tab" class="tab" data-view="browse" aria-selected="false">Browse</button>
+    <button role="tab" class="tab" data-view="practice" aria-selected="false">Practice</button>
+  </nav>
+
+  <main>
+    <section id="view-today" class="view">
+      <p class="hint" id="todayHint"></p>
+      <div class="cards" id="todayCards"></div>
+    </section>
+
+    <section id="view-browse" class="view" hidden>
+      <div class="filters">
+        <input type="search" id="search" placeholder="Search a word in any language…" aria-label="Search">
+        <select id="catSelect" aria-label="Topic"></select>
+      </div>
+      <div class="cards" id="browseCards"></div>
+    </section>
+
+    <section id="view-practice" class="view" hidden>
+      <div id="practiceArea"></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    Free &amp; open source · <a href="https://github.com/drasd-personal/kalima" target="_blank" rel="noopener">Add a word or a language on GitHub</a>
+  </footer>
+
+  <script src="words.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
